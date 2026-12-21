@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [Binary Watch 2.PrjPcb]
+   Generated File[Binary Watch 2.1.TXT]
+   Generated File[Binary Watch 2.1.LDP]
+   Generated File[Binary Watch 2.1.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 9:30:17 PM On 11/15/2026
